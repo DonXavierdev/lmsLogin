@@ -17,7 +17,7 @@ export default function Navbar() {
     <nav className="w-full h-14 border-b flex items-center justify-between px-6">
       {/* Left: Logo */}
       <Link to="/" className="flex items-center gap-2">
-        <img src={logo} alt="Logo" className="size-15" />
+        <img src={logo} alt="Logo" className="w-45 h-35 p-4" />
       </Link>
 
       {/* Right: Auth actions */}
